@@ -1,0 +1,29 @@
+gui:
+  title: "&6&lMerge XP Bottles"
+  size: 54
+  
+messages:
+  invalid-item: "&cOnly XP bottles can be merged! Items returned."
+  success: "&aSuccessfully merged &e%amount% &aXP bottles!"
+  no-bottles: "&cNo XP bottles found to merge!"
+  items-returned: "&eAll items have been returned to your inventory."
+
+merged-bottle:
+  name: "&b&lMerged XP Bottle &7(x%amount%)"
+  lore:
+    - "&7Contains experience from"
+    - "&e%amount% &7XP bottles"
+    - ""
+    - "&aRight-click to use!"
+
+gui-items:
+  info:
+    name: "&e&lHow to Use"
+    lore:
+      - "&7Place XP bottles in this GUI"
+      - "&7to merge them into one bottle."
+      - ""
+      - "&eClose the inventory to merge!"
+  
+  border:
+    name: " "

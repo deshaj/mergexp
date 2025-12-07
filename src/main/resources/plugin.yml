@@ -1,0 +1,12 @@
+name: MergeXP
+version: 1.0.0
+main: com.mergexp.MergeXPPlugin
+api-version: '1.13'
+author: YourName
+description: Merge XP bottles into consolidated bottles
+
+commands:
+  mergexp:
+    description: Open the XP bottle merge GUI
+    usage: /<command>
+    aliases: [mxp, xpmerge]
